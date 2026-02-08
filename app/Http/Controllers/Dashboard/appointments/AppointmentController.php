@@ -48,4 +48,13 @@ class AppointmentController extends Controller
         session()->flash('add');
         return back();
     }
+
+
+    public function destroy($id)
+    {
+        Appointment::destroy($id);
+        session()->flash('delete');
+        return back();
+    }
+
 }
